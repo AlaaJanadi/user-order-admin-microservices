@@ -1,0 +1,16 @@
+# register new User
+POST http://localhost:8081/users/register
+Content-Type: application/json
+
+{
+    "email": "basel@example.com",
+    "password": "userpass"
+}
+
+### get all users
+GET http://localhost:8081/users
+Content-Type: application/json
+
+### get user by id
+GET http://localhost:8081/users/1
+Content-Type: application/json
